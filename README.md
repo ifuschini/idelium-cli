@@ -45,7 +45,7 @@ syntax independently.
 
 ## Requirements
 
-- CPython 3.10, 3.11, 3.12, or 3.13.
+- CPython 3.11, 3.12, or 3.13.
 - `pip` and a virtual environment are strongly recommended.
 - Network access to Idelium API and any tested endpoint.
 - A supported browser and driver for local Selenium execution, or a reachable
@@ -623,7 +623,7 @@ check-manifest
 python -m build
 ```
 
-CI also imports the package and runs `idelium --help` on CPython 3.10 through
+CI also imports the package and runs `idelium --help` on CPython 3.11 through
 3.13. The coverage run measures branch coverage and enforces the current 27%
 project gate.
 

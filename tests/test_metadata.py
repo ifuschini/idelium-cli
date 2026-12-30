@@ -9,7 +9,7 @@ import unittest
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-SUPPORTED_VERSIONS = ["3.10", "3.11", "3.12", "3.13"]
+SUPPORTED_VERSIONS = ["3.11", "3.12", "3.13"]
 
 
 class MetadataConsistencyTest(unittest.TestCase):
@@ -18,7 +18,8 @@ class MetadataConsistencyTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
 
-        self.assertIn('python_requires=">=3.10,<3.14"', setup_source)
+        self.assertIn('python_requires=">=3.11,<3.14"', setup_source)
+        self.assertIn("'Pillow>=13,<14'", setup_source)
         for version in SUPPORTED_VERSIONS:
             self.assertIn(
                 '"Programming Language :: Python :: {}"'.format(version),

@@ -37,7 +37,6 @@ setup(
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3 :: Only",
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
@@ -80,7 +79,7 @@ setup(
                       'libmagic>=1,<2',
                       'Appium-Python-Client>=4,<6',
                       'webdriver-manager>=4,<5',
-                      'Pillow>=10,<13',
+                      'Pillow>=13,<14',
                       'requests>=2.32,<3',
                       'requests_hawk>=1.2,<2',
                       'requests_oauthlib>=2,<3',
@@ -120,5 +119,5 @@ setup(
         ],
     },
     zip_safe=False,
-    python_requires=">=3.10,<3.14",
+    python_requires=">=3.11,<3.14",
 )

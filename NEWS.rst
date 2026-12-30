@@ -7,6 +7,8 @@ Idelium CLI release notes
 Development release
 ~~~~~~~~~~~~~~~~~~~
 
+* Requires Python 3.11 or newer and Pillow 13 to include the latest Pillow security fix.
+
 * Improves DSL execution failure reporting so remote step-result errors do not
   hide the original test failure.
 * Refreshes the API session before posting step results, improving reliability
