@@ -1,6 +1,15 @@
 Idelium CLI release notes
 =========================
 
+1.0.15 (2026-12-30)
+-------------------
+
+Security and compatibility
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* Requires Python 3.11 or newer and Pillow 13 to include the latest Pillow security fix.
+* Includes the DSL execution failure reporting and API session refresh improvements from the 1.0.15 development releases.
+
 1.0.15.dev1 (2026-08-05)
 ------------------------
 
